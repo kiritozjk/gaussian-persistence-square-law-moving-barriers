@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the versioned research note and reproducibility package."
+title: "Exact persistence rates for purely singular Gaussian spectra: fixed and macroscopic moving barriers"
+type: software
+version: "0.1"
+date-released: 2026-12-06
+authors:
+  - given-names: Jingkun
+    family-names: Zhang
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0002-5055-2527"
+repository-code: "https://github.com/kiritozjk/gaussian-persistence-square-law-moving-barriers"
+abstract: "For centered stationary Gaussian processes with purely singular spectral measures, this note derives a finite-window capacity sandwich and an exact liminf/limsup quadratic relation for positive-level persistence rates. When the symmetric derivative of spectral mass at the origin is finite and positive, it proves an exact long-window rate for continuous two-sided moving barriers of positive width. The rate is the integral of the squared distance from zero to the instantaneous allowed interval, divided by four pi times the symmetric derivative. Fixed asymmetric barriers and interlaced contacts are included. The note is not peer reviewed and makes no historical-priority claim."

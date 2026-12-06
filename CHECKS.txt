@@ -1,0 +1,34 @@
+Reproducibility checks for R22 / Astra Problem 16
+Research note v0.1
+Verification date: 2026-12-06
+Execution environment: Windows 10, Python 3.13.9, NumPy 2.3.5
+Commands: python verify_covariance_scaling.py; python verify_moving_tube.py
+
+1. verify_covariance_scaling.py
+Exit code: 0
+Full-window theoretical limit: 1.1780972450961724
+T*Var(Y_T), T=10: 0.918637038413
+T*Var(Y_T), T=30: 1.078400672353
+T*Var(Y_T), T=100: 1.145074987320
+T*Var(Y_T), T=300: 1.166739416153
+Disjoint-bump diagonal target: 0.471238898038469
+Disjoint-bump diagonal values approach the target and cross-covariance approaches zero.
+Interpretation: finite-sum covariance scaling corroboration only.
+
+2. verify_moving_tube.py
+Exit code: 0
+Minimum tube width: 0.27999999999999997
+Positive-lower-bound fraction: 0.4265945734054266
+Negative-upper-bound fraction: 0.3063886936113064
+Straddling-zero fraction: 0.267016732983267
+Projection identity maximum error: 0.0
+Convex-interior margin: 0.02799999999999997
+Integral of nearest-zero profile squared: 0.019437684771093432
+Symmetric derivative d for explicit pure-point measure: 0.5
+Predicted rate from theorem: 0.003093603613581576
+Interpretation: deterministic geometry and rate-integral checks only.
+
+Limitations:
+- Neither script simulates nor verifies the rare-event probability asymptotic.
+- Numerical checks corroborate constants and deterministic identities; the analytic proofs remain the basis of the theorem.
+- Internal proof audit is not an external referee report.

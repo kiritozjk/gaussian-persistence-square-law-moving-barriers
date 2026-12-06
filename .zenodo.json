@@ -1,0 +1,26 @@
+{
+  "title": "Exact persistence rates for purely singular Gaussian spectra: fixed and macroscopic moving barriers",
+  "creators": [
+    {
+      "name": "Zhang, Jingkun",
+      "orcid": "0009-0002-5055-2527",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "<p>For centered stationary Gaussian processes with purely singular spectral measures, this note derives a finite-window capacity sandwich and an exact liminf/limsup quadratic relation for positive-level persistence rates. When the symmetric derivative of spectral mass at the origin is finite and positive, it proves an exact long-window rate for continuous two-sided moving barriers of positive width. The rate is the integral of the squared distance from zero to the instantaneous allowed interval, divided by four pi times the symmetric derivative. Fixed asymmetric barriers and interlaced contacts are included.</p><p>Jingkun Zhang is the accountable human author. Astra supplied the initial Problem 16 framing and proof construction; ChatGPT independently reviewed, refined and prepared the mathematical exposition and reproducibility checks. AI systems are acknowledged as tools and are not scholarly authors.</p><p>This is a non-peer-reviewed research note, not a journal publication. No exhaustive novelty or historical-priority claim is made.</p><p>Original scholarly text and documentation: CC BY 4.0. Original code: MIT, only to the extent of rights held. Third-party material is excluded.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "0.1",
+  "language": "eng",
+  "keywords": [
+    "Gaussian stationary processes",
+    "persistence probabilities",
+    "purely singular spectral measures",
+    "Cameron-Martin theorem",
+    "reproducing kernel Hilbert spaces",
+    "two-sided barriers",
+    "moving boundaries",
+    "spectral capacity"
+  ]
+}
